@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.bootloader.efi-stub",
+  "name": "EFI Boot Stub",
+  "version": "1.0.0",
+  "kind": "tool",
+  "appDir": "app",
+  "summary": "Linux EFI stub (libstub) menu replica for Cosmos. No boot menu exists by design: UEFI loads the kernel image directly (CONFIG_EFI_STUB); only the kernel log appears.",
+  "description": "No boot menu exists by design: UEFI loads the kernel image directly (CONFIG_EFI_STUB); only the kernel log appears.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "bootloader",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "efi-stub"
+  ]
+}

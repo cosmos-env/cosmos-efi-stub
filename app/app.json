@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.bootloader.efi-stub",
+  "name": "EFI Boot Stub",
+  "version": "1.0.0",
+  "kind": "tool",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "efi-stub"
+  ]
+}

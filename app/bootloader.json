@@ -1,0 +1,8 @@
+{
+  "bootloader": "efi-stub",
+  "upstream": "Linux EFI stub (libstub)",
+  "repo": "https://github.com/torvalds/linux/tree/master/drivers/firmware/efi/libstub",
+  "screenshot": "",
+  "screenshot_page": "",
+  "description": "No boot menu exists by design: UEFI loads the kernel image directly (CONFIG_EFI_STUB); only the kernel log appears."
+}
